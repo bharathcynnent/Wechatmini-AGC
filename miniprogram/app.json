@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "pages/index/index",
+    "components/header/header",
+    "components/body/body",
+    "components/footer/footer",
+    "pages/reports/reports",
+    "pages/profile/profile",
+    "pages/resources/resources"
+  ],
+  "window": {
+    "navigationBarTitleText": "Styleguide",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

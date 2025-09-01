@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.5" height="85.44" viewBox="0 0 296.5 85.44">
+  <defs>
+    <filter id="Rectangle_Copy_4" x="0" y="0" width="296.5" height="85.44" filterUnits="userSpaceOnUse">
+      <feOffset dy="2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#999ba8" flood-opacity="0.251"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Rectangle_Copy_4)">
+    <path id="Rectangle_Copy_4-2" data-name="Rectangle Copy 4" d="M0,29.614l49.925.054a50,50,0,0,0,28.4-8.814L95.65,8.932a50,50,0,0,1,56.7,0l17.321,11.923a50,50,0,0,0,28.4,8.814l50.425-.054v7.945H0Z" transform="translate(24 21.88)" fill="#126f67"/>
+  </g>
+</svg>

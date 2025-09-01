@@ -1,0 +1,10 @@
+<view class="container">
+  <header />
+  
+  <scroll-view class="body-container" scroll-y="true">
+    <body id="bodyComp" />
+  </scroll-view>
+  
+  <footer id="footerComp" />
+  <bottom-tab current-page="home"></bottom-tab>
+</view>

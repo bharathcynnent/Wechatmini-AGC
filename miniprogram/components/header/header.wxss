@@ -1,0 +1,83 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  background-color: #FAFAFA;
+  padding: 30rpx;
+  justify-content: flex-start;
+}
+
+.guardian-icon {
+  width: 350rpx;
+  height: 40rpx;
+  margin-right: 5rpx;
+}
+
+.chemical-text {
+  font-size: 35rpx;
+  color: #1965BC;
+  font-weight: 400;
+}
+
+.toggle-option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 28rpx;
+  transition: background 0.3s;
+  position: relative;
+  z-index: 1;
+  font-family: Arial;
+}
+.toggle-option.active {
+  color: #FFFFFF;
+  background: #fff;
+  border-radius: 50rpx;
+  font-weight: bold;
+}
+.toggle-option.hidden {
+  color: #FFFFFF;
+}
+
+.toggle-switch {
+  position: relative;
+  display: flex;
+  width: 110rpx;
+  height: 65rpx;
+  background: #0FA796;
+  border-radius: 60rpx;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10rpx;
+  overflow: hidden;
+  margin-left: 75rpx;
+}
+
+.toggle-option {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #FFFFFF;
+  z-index: 2;
+}
+
+.circle {
+  position: absolute;
+  width: 50rpx;
+  height: 50rpx;
+  background: #fff;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: left 0.3s, right 0.3s;
+  z-index: 1;
+}
+
+.circle.left {
+  left: 8rpx;
+}
+
+.circle.right {
+  right: 8rpx;
+}

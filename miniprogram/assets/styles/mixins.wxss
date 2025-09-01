@@ -1,0 +1,19 @@
+.rounded-lg {
+  border-radius: 20rpx;
+}
+
+.rounded-full {
+  border-radius: 9999rpx;
+}
+
+.shadow-card {
+  box-shadow: 0rpx 4rpx 12rpx rgba(0, 0, 0, 0.1);
+}
+
+.shadow-hover {
+  transition: all 0.3s;
+}
+.shadow-hover:hover {
+  transform: translateY(-2rpx);
+  box-shadow: 0rpx 6rpx 14rpx rgba(0, 0, 0, 0.15);
+}

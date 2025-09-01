@@ -1,0 +1,33 @@
+<view class="page-body">
+
+<view class="header-img-card">
+  <image class="header-img" src="../../assets/images/agp-landing-page.jpg" mode="aspectFill"/>
+</view>
+
+<view class="menu-card">
+  <view class="card-top">
+    <image src="../../assets/icons/ACS icon.svg" class="card-icon"/>
+    <image src="../../assets/icons/Arrow icon.svg" class="card-arrow"/>
+  </view>
+  <text class="card-title">{{text.menu1Title}}</text>
+  <text class="card-desc">{{text.menu1Desc}}</text>
+</view>
+
+<view class="menu-card">
+  <view class="card-top">
+    <image src="../../assets/icons/PADD Icon.svg" class="card-icon"/>
+    <image src="../../assets/icons/Arrow icon.svg" class="card-arrow"/>
+  </view>
+  <text class="card-title">{{text.menu2Title}}</text>
+  <text class="card-desc">{{text.menu2Desc}}</text>
+</view>
+
+<view class="menu-card">
+  <view class="card-top">
+    <image src="../../assets/icons/PTR icon.svg" class="card-icon"/>
+    <image src="../../assets/icons/Arrow icon.svg" class="card-arrow"/>
+  </view>
+  <text class="card-title">{{text.menu3Title}}</text>
+  <text class="card-desc">{{text.menu3Desc}}</text>
+</view>
+</view>

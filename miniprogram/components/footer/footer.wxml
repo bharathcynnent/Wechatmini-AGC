@@ -1,0 +1,67 @@
+<!-- <view class="bottom-tab">
+  <view class="tab-item {{currentPage === 'home' ? 'active' : ''}}" bindtap="goHome">
+    <image src="../../assets/icons/home.svg" class="tab-icon"></image>
+    <text class="tab-texts">{{text.footerHome}}</text>
+    <view class="active-lines"></view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'reports' ? 'active' : ''}}" bindtap="goReports">
+    <image src="../../assets/icons/reports.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerReports}}</text>
+    <view class="active-line"></view>
+  </view>
+
+  <view class="tab-center" bindtap="goAdd">
+    <image class="bg-img" src="../../assets/images/curve-design.svg"></image>
+    <view class="plus-btn">
+      <image class="plus-icon" src="../../assets/icons/plus.svg"></image>
+    </view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'resources' ? 'active' : ''}}" bindtap="goResources">
+    <image src="../../assets/icons/resources.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerResources}}</text>
+    <view class="active-line"></view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'profile' ? 'active' : ''}}" bindtap="goProfile">
+    <image src="../../assets/icons/profile.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerProfile}}</text>
+    <view class="active-line"></view>
+  </view>
+</view> -->
+
+<view class="bottom-tab">
+  <view class="tab-item {{currentPage === 'home' ? 'active' : ''}}" bindtap="goHome">
+    <image src="../../assets/icons/home.svg" class="tab-icon"></image>
+    <text class="tab-texts">{{text.footerHome}}</text>
+    <view class="active-lines"></view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'reports' ? 'active' : ''}}" bindtap="goReports">
+    <image src="../../assets/icons/reports.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerReports}}</text>
+    <view class="active-line"></view>
+  </view>
+
+  <view class="tab-center-wrap">
+    <image class="bg-img" src="../../assets/images/curve-design.svg"></image>
+    <view class="tab-center" bindtap="goAdd">
+      <view class="plus-btn">
+        <image class="plus-icon" src="../../assets/icons/plus.svg"></image>
+      </view>
+    </view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'resources' ? 'active' : ''}}" bindtap="goResources">
+    <image src="../../assets/icons/resources.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerResources}}</text>
+    <view class="active-line"></view>
+  </view>
+
+  <view class="tab-item {{currentPage === 'profile' ? 'active' : ''}}" bindtap="goProfile">
+    <image src="../../assets/icons/profile.svg" class="tab-icon"></image>
+    <text class="tab-text">{{text.footerProfile}}</text>
+    <view class="active-line"></view>
+  </view>
+</view>

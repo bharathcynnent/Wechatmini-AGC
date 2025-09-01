@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "header": "/components/header/header",
+    "body": "/components/body/body",
+    "footer": "/components/footer/footer"
+  }
+}

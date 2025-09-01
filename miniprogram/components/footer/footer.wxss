@@ -1,0 +1,106 @@
+.bottom-tab {
+  position: relative;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 105rpx;
+  background: #126F67;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  padding-bottom: 10rpx;
+}
+
+.tab-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22rpx;
+  position: relative;
+  padding-bottom: 15rpx;
+}
+
+.tab-item.active {
+  color: #13BBA8;
+}
+
+.tab-icon {
+  width: 100rpx;
+  height: 40rpx;
+  margin-bottom: 6rpx;
+}
+
+.tab-text {
+  font-size: 22rpx;
+}
+
+.tab-center-wrap {
+  position: relative;
+  width: 140rpx;
+  height: 140rpx;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.bg-img {
+  position: absolute;
+  bottom: 55rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700rpx;
+  height: 126rpx;
+  z-index: 0;
+}
+
+.tab-center {
+  margin-top: 0; 
+  width: 120rpx;
+  height: 110rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.plus-btn {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plus-icon {
+  width: 50rpx;
+  height: 50rpx;
+}
+
+.active-line {
+  position: absolute;
+  bottom: 0;
+  width: 40rpx;
+  height: 6rpx;
+  border-radius: 3rpx;
+  background: transparent;
+}
+
+.tab-item.active .active-line {
+  background: #13BBA8;
+}
+
+.active-lines {
+  width: 80rpx;
+  height: 6rpx;
+  background: #13BBA8;
+}
+
+.tab-texts {
+  color: #13BBA8;
+}

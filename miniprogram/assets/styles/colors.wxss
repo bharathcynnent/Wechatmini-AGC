@@ -1,0 +1,10 @@
+:root {
+  --primary-color: #0fa796;
+  --secondary-color: #1965bc;
+  --accent-color: #13bba8;
+  --background-light: #fafafa;
+  --background-dark: #126f67;
+  --text-dark: #333;
+  --text-muted: #747474;
+  --white: #fff;
+}

@@ -1,0 +1,9 @@
+<view class="header-container">
+  <image src="../../assets/images/AnsellGuardianLogo.svg" class="guardian-icon"/>
+  <text class="chemical-text">Chemical</text>
+  <view class="toggle-switch">
+    <view class="circle {{lang === 'ch' ? 'right' : 'left'}}"></view>
+    <view class="toggle-option" bindtap="setLang" data-lang="ch">Ch</view>
+    <view class="toggle-option" bindtap="setLang" data-lang="en">En</view>
+  </view>
+</view>
